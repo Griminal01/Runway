@@ -2,6 +2,12 @@
 
 Runway is a mobile budgeting app for people paid monthly in pounds sterling. It estimates what you can spend today while keeping money aside for essentials until payday.
 
+## First use
+
+Open the app in the browser you plan to keep using. Enter your payday, balance and commitments, then check **Safe today** against the example below. Treat it as an estimate and check upcoming payments before spending.
+
+[Local setup](#run-locally) · [Where your data lives](#data-and-privacy)
+
 ## How Safe today works
 
 Runway subtracts bills due before payday, the remaining food budget (the **Food Floor**), scheduled pot top-ups and a buffer from your balance. It divides the remainder by the days until payday. The displayed amount never drops below £0.
@@ -10,7 +16,7 @@ For example, if £120 remains after those deductions and payday is 10 days away,
 
 ## Run locally
 
-With a current LTS release of Node.js and npm installed, run these commands from the repository root.
+With Node.js 22 (used by CI) and npm installed, run these commands from the repository root.
 
 ```sh
 npm ci
